@@ -1,0 +1,22 @@
+package ejercicio3;
+
+import java.util.Scanner;
+
+public class EJ3 {
+
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Ingrese un numero: ");
+        int n = sc.nextInt();
+
+        int factorial = 1;
+
+        for (int i = 1; i <= n; i++) {
+            factorial = factorial * i;
+        }
+
+        System.out.println("El factorial del numero es: " + factorial);
+    }
+
+}
